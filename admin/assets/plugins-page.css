@@ -1,0 +1,20 @@
+tr[data-slug="gitysoft-seo-premium"] .plugin-title strong::after,
+tr[data-plugin*="gitysoft-seo"] .plugin-title strong::after {
+	content: " ★ PREMIUM";
+	background: linear-gradient(135deg, #7039f9, #F59E0B);
+	color: #FFFFFF;
+	font-size: 10px;
+	font-weight: 800;
+	letter-spacing: 0.5px;
+	padding: 2px 8px;
+	border-radius: 12px;
+	margin-left: 8px;
+	vertical-align: middle;
+	display: inline-block;
+	box-shadow: 0 2px 4px rgba(112, 57, 249, 0.25);
+}
+tr[data-slug="gitysoft-seo-premium"],
+tr[data-plugin*="gitysoft-seo"] {
+	background-color: #FAF8FE !important;
+	border-left: 4px solid #7039f9 !important;
+}
